@@ -1,0 +1,30 @@
+# Julia
+Manifest.toml
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+/docs/build/
+/docs/site/
+deps/deps.jl
+
+# Rendered audio
+*.wav
+*.aiff
+*.flac
+
+# IDE (this tree was created as a PyCharm project; none of it belongs in the package)
+.idea/
+*.iml
+.vscode/
+
+# Python artifacts inherited from the PyCharm project template
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.python-version
+
+# System files
+.DS_Store
+Thumbs.db

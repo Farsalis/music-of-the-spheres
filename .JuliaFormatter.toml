@@ -1,0 +1,9 @@
+# Formatted with JuliaFormatter v2. v1 reads these same settings differently, so
+# running it against this tree produces a large spurious diff.
+style = "blue"
+indent = 4
+margin = 92
+normalize_line_endings = "unix"
+short_to_long_function_def = false
+always_use_return = true
+trailing_comma = true
